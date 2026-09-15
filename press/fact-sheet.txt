@@ -1,0 +1,34 @@
+GENTLE BLOCKS — FACT SHEET
+
+One line
+The block puzzle that never rushes you and never interrupts you.
+
+Short description
+Gentle Blocks is a free, calm block puzzle for iPhone and iPad made for unhurried minds. Big, clear tiles. No timers, no pressure, and never an ad in the middle of a game. One gentle Daily Bloom puzzle each day, the same for everyone in the world, with a small garden that grows with your streak.
+
+Who it is for
+Adults 60 and over, people with low vision or tremor, and anyone tired of puzzle games that shout. Designed around the complaints people make about other block games: mid-game ads, tiny tiles, timers, and "watch this to continue" traps.
+
+Key facts
+- Price: free. One purchase of $6.99 removes ads forever. No subscription.
+- Ads: only between games, capped. Never mid-game.
+- Accessibility: large tiles, high-contrast theme, shapes-on-blocks mode for colour-blind players, free undo, no time limits.
+- Privacy: no accounts, no sign-up. The app itself collects no personal data.
+- Platforms: iPhone and iPad (iOS 17 or later), Mac with Apple silicon, Apple Vision.
+- Size: about 5 MB. Works offline.
+- Age rating: 4+.
+- Released: July 2026 on the App Store, available in 175 countries.
+- Game Center: optional daily and all-time leaderboards.
+
+Links
+App Store: https://apps.apple.com/app/id6787049916
+Website: https://gargvr.github.io/gentleblocks/
+Press kit: https://gargvr.github.io/gentleblocks/press/
+Privacy: https://gargvr.github.io/gentleblocks/privacy/
+
+Maker
+Himanshu Garg, solo developer. Built for his grandmother after watching her tap ads by mistake and lose her place in other games.
+Contact: gargh600@gmail.com
+
+Promo codes
+Free "Remove Ads Forever" codes are available for community groups, senior centres, carers' organisations and reviewers on request.

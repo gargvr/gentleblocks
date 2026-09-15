@@ -1,3 +1,7 @@
+---
+title: Gentle Blocks — Privacy Policy
+permalink: /privacy/
+---
 # Gentle Blocks — Privacy Policy
 
 *Last updated: July 2, 2026*

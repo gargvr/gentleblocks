@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gentle Blocks · A calm block puzzle that never rushes you</title>
+<meta name="description" content="Gentle Blocks is a free block puzzle for iPhone and iPad made for unhurried minds. Big clear tiles, no timers, and never an ad in the middle of your game.">
+<link rel="canonical" href="https://gargvr.github.io/gentleblocks/">
+<link rel="icon" type="image/png" href="assets/icon-180.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta property="og:title" content="Gentle Blocks · A calm block puzzle that never rushes you">
+<meta property="og:description" content="Free on iPhone and iPad. Big clear tiles, no timers, no ads mid-game. One Daily Bloom puzzle, the same for everyone in the world.">
+<meta property="og:image" content="https://gargvr.github.io/gentleblocks/assets/icon-512.png">
+<meta property="og:url" content="https://gargvr.github.io/gentleblocks/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Gentle Blocks","operatingSystem":"iOS 17.0 or later","applicationCategory":"GameApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Himanshu Garg"},"url":"https://apps.apple.com/app/id6787049916","description":"A calm block puzzle for iPhone and iPad. Big clear tiles, no timers, never an ad in the middle of a game."}
+</script>
+<style>
+  :root{
+    --cream:#FAF3E7; --cream-deep:#F1E6D2; --card:#FFFDF8; --ink:#3A3345; --ink-soft:#6B6377;
+    --teal:#4E9B8F; --teal-deep:#3F8378; --coral:#E8705F; --amber:#F2A93B; --leaf:#7FA95C; --corn:#5B7DB1; --plum:#9A6B99;
+    --radius:22px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:ui-rounded,"SF Pro Rounded","SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:19px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--teal-deep)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font-weight:800;font-size:20px}
+  .brand img{width:40px;height:40px;border-radius:11px}
+  nav a{margin-left:22px;text-decoration:none;color:var(--ink-soft);font-weight:600;font-size:17px}
+  nav a:hover{color:var(--ink)}
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:36px 0 24px}
+  .hero h1{font-size:clamp(38px,6vw,60px);line-height:1.05;margin:0 0 16px;letter-spacing:-.02em}
+  .hero h1 span{color:var(--teal)}
+  .hero p.lead{font-size:22px;color:var(--ink-soft);margin:0 0 26px;max-width:32ch}
+  .cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .cta img{height:58px;width:auto}
+  .cta small{color:var(--ink-soft);font-size:16px;line-height:1.35}
+  .phone{justify-self:center;width:min(300px,80vw);filter:drop-shadow(0 30px 40px rgba(58,51,69,.18))}
+  .phone img{width:100%;height:auto;border-radius:34px;display:block}
+  .promises{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:34px 0 10px}
+  .promise{background:var(--card);border:1px solid var(--cream-deep);border-radius:var(--radius);padding:24px 22px}
+  .promise .dot{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:24px;margin-bottom:12px}
+  .promise h3{margin:0 0 6px;font-size:21px}
+  .promise p{margin:0;color:var(--ink-soft);font-size:17px}
+  section{padding:44px 0}
+  section h2{font-size:clamp(28px,4vw,38px);margin:0 0 10px;letter-spacing:-.01em}
+  section p.sub{color:var(--ink-soft);margin:0 0 26px;font-size:19px;max-width:60ch}
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .shots figure{margin:0}
+  .shots img{width:100%;height:auto;border-radius:20px;display:block;box-shadow:0 14px 30px rgba(58,51,69,.12)}
+  .shots figcaption{font-size:15px;color:var(--ink-soft);margin-top:8px;text-align:center}
+  .band{background:var(--card);border:1px solid var(--cream-deep);border-radius:28px;padding:34px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+  ul.checks{list-style:none;padding:0;margin:0}
+  ul.checks li{padding-left:34px;position:relative;margin:10px 0;font-size:18px}
+  ul.checks li:before{content:"✓";position:absolute;left:0;top:0;width:24px;height:24px;border-radius:8px;background:var(--teal);color:#fff;font-weight:800;font-size:15px;display:grid;place-items:center;margin-top:3px}
+  .btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:14px;font-size:18px}
+  .btn.ghost{background:transparent;color:var(--teal-deep);border:2px solid var(--teal)}
+  .btn:hover{background:var(--teal-deep);color:#fff}
+  .kit{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .kit a{display:block;background:var(--card);border:1px solid var(--cream-deep);border-radius:18px;padding:18px;text-decoration:none;color:var(--ink)}
+  .kit a b{display:block;font-size:18px;margin-bottom:4px}
+  .kit a span{color:var(--ink-soft);font-size:15px}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+  .fact{background:var(--cream-deep);border-radius:16px;padding:14px 16px;font-size:16px}
+  .fact b{display:block;font-size:14px;color:var(--ink-soft);font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+  blockquote{margin:0;padding:22px 26px;border-left:5px solid var(--amber);background:var(--card);border-radius:0 18px 18px 0;font-size:19px}
+  footer{padding:40px 0 60px;color:var(--ink-soft);font-size:16px;border-top:1px solid var(--cream-deep);margin-top:20px}
+  footer a{margin-right:18px}
+  @media (max-width:820px){
+    .hero{grid-template-columns:1fr;text-align:center}
+    .hero p.lead{margin-left:auto;margin-right:auto}
+    .cta{justify-content:center}
+    .promises,.shots,.kit,.facts,.two{grid-template-columns:1fr 1fr}
+    nav a{margin-left:14px;font-size:15px}
+  }
+  @media (max-width:520px){
+    body{font-size:18px}
+    .promises,.kit,.facts,.two{grid-template-columns:1fr}
+    .shots{grid-template-columns:1fr 1fr}
+    .band{padding:24px 20px}
+    nav{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="assets/icon-180.png" alt="" width="40" height="40">Gentle Blocks</a>
+    <nav>
+      <a href="#screens">Screens</a>
+      <a href="#groups">For groups</a>
+      <a href="#press">Press kit</a>
+      <a href="privacy">Privacy</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>The block puzzle that <span>never rushes you.</span></h1>
+      <p class="lead">Big, clear tiles. No timers. And never, ever an ad in the middle of your game. Made for unhurried minds, and for anyone tired of games that shout.</p>
+      <div class="cta">
+        <a href="https://apps.apple.com/app/id6787049916" aria-label="Download Gentle Blocks on the App Store"><img src="assets/app-store-badge.svg" alt="Download on the App Store"></a>
+        <small>Free on iPhone and iPad.<br>No account. Works offline. iOS 17 or later.</small>
+      </div>
+    </div>
+    <div class="phone"><img src="assets/iphone-01-hero.png" alt="Gentle Blocks game board with large colourful tiles on a cream background"></div>
+  </div>
+
+  <div class="promises">
+    <div class="promise"><div class="dot" style="background:#E3F0EC">🌿</div><h3>Never hurried</h3><p>No clock, no countdown, no penalties for thinking. Undo is free. Games are never lost, only finished.</p></div>
+    <div class="promise"><div class="dot" style="background:#FBE6E1">🚫</div><h3>Never interrupted</h3><p>Ads appear only between games, and rarely. One purchase of $6.99 removes them forever. No subscription.</p></div>
+    <div class="promise"><div class="dot" style="background:#FCEFD6">👁️</div><h3>Made to be seen</h3><p>Large tiles, a high-contrast theme and a shapes-on-blocks mode for colour-blind players, right on the settings screen.</p></div>
+  </div>
+
+  <section id="screens">
+    <h2>One Daily Bloom, the same for everyone</h2>
+    <p class="sub">Each day brings one gentle puzzle, identical for every player in the world. Scores are comparable, so a grandparent and a grandchild can trade share cards in the family chat. Streaks grow a small garden. Nothing is ever taken away.</p>
+    <div class="shots">
+      <figure><img src="assets/iphone-05-honest.png" alt="Home screen with the Daily Bloom card and a large Play button"><figcaption>Home and Daily Bloom</figcaption></figure>
+      <figure><img src="assets/iphone-02-ghost.png" alt="A ghost preview shows where a piece will land before you let go"><figcaption>See where a piece lands</figcaption></figure>
+      <figure><img src="assets/iphone-03-clarity.png" alt="High-contrast mode with shapes drawn on each block"><figcaption>High contrast and shapes</figcaption></figure>
+      <figure><img src="assets/iphone-04-daily.png" alt="Daily puzzle screen"><figcaption>One puzzle a day, worldwide</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="groups">
+    <div class="band">
+      <div class="two">
+        <div>
+          <h2>For senior centres, carers and community groups</h2>
+          <p class="sub" style="margin-bottom:14px">If you run activities, a tech class, a memory café or a newsletter for older adults, Gentle Blocks is safe to recommend. It was designed around the complaints people make about other puzzle apps.</p>
+          <ul class="checks">
+            <li>No accounts, no sign-up, no personal data collected by the app.</li>
+            <li>Nothing pops up mid-game. No fake "watch this to continue" traps.</li>
+            <li>Drag-and-drop with large targets. A short built-in tutorial on first play.</li>
+            <li>Free promo codes for "Remove Ads Forever" are available for your members. Just ask.</li>
+          </ul>
+        </div>
+        <div>
+          <blockquote>"I built this for my grandmother, who kept tapping ads by mistake in other games and losing her place. Gentle Blocks does not do that. It waits."<br><br><b>Himanshu Garg</b>, maker of Gentle Blocks</blockquote>
+          <p style="margin:22px 0 0"><a class="btn" href="mailto:gargh600@gmail.com?subject=Gentle%20Blocks%20for%20our%20group">Email Himanshu</a> &nbsp; <a class="btn ghost" href="https://apps.apple.com/app/id6787049916">View on the App Store</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="press">
+    <h2>Press kit</h2>
+    <p class="sub">Everything below is free to use in articles, newsletters and resource pages. Screenshots are App Store resolution.</p>
+    <div class="kit">
+      <a href="press/gentle-blocks-icon-1024.png"><b>App icon</b><span>1024 × 1024 PNG</span></a>
+      <a href="press/"><b>Screenshots</b><span>5 iPhone (1320 × 2868) and 3 iPad (2064 × 2752)</span></a>
+      <a href="press/fact-sheet.txt"><b>Fact sheet</b><span>Plain-text description, boilerplate and links</span></a>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>Price</b>Free. $6.99 once to remove ads.</div>
+      <div class="fact"><b>Platforms</b>iPhone, iPad, Mac (Apple silicon), Apple Vision</div>
+      <div class="fact"><b>Released</b>July 2026, App Store worldwide</div>
+      <div class="fact"><b>Age rating</b>4+. No accounts. No data collected.</div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="privacy">Privacy policy</a>
+    <a href="mailto:gargh600@gmail.com">gargh600@gmail.com</a>
+    <a href="https://apps.apple.com/app/id6787049916">App Store</a>
+    <div style="margin-top:14px">© 2026 Himanshu Garg. Apple, the Apple logo and App Store are trademarks of Apple Inc.</div>
+  </footer>
+</div>
+</body>
+</html>
